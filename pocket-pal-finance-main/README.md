@@ -1,9 +1,3 @@
-git add .
-git commit -m "Your message"
-git push origin maingit add .
-git commit -m "Your message"
-git push origin main💰 Personal Finance Tracker
-
 A clean and simple web application that helps users track their income, expenses, and monthly financial insights.
 This project demonstrates CRUD operations, data visualization, and user-friendly design.
 
